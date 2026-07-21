@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HBD Shimaa ❤️</title>
+
+<style>
+
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff4f8b,#ff99bb);
+    font-family:Tahoma,sans-serif;
+}
+
+.container{
+    width:350px;
+    padding:30px;
+    text-align:center;
+    background:rgba(255,255,255,0.15);
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+    color:white;
+}
+
+h1{
+    font-size:30px;
+}
+
+input{
+    width:90%;
+    padding:12px;
+    margin:15px 0;
+    border:none;
+    border-radius:10px;
+}
+
+button{
+    width:95%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.footer{
+    margin-top:20px;
+    font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>❤️ H.B.D Shimaa 20 year ❤️</h1>
+
+<input
+type="password"
+id="password"
+placeholder="ادخل كلمة السر">
+
+<button onclick="checkPassword()">
+دخول
+</button>
+
+<div class="footer">
+By Hamrawy Program
+</div>
+
+</div>
+
+<audio id="music" src="music.mp3"></audio>
+
+<script>
+
+function checkPassword(){
+
+let pass =
+document.getElementById("password").value;
+
+if(pass === "1/8/2006"){
+
+document.getElementById("music").play();
+
+setTimeout(function(){
+
+window.location.href="page2.html";
+
+},1000);
+
+}else{
+
+alert("كلمة السر غير صحيحة");
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
